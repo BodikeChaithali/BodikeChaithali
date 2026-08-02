@@ -5,7 +5,7 @@ Software Engineering • Backend Development • Full Stack Development
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&center=true&vCenter=true&width=700&lines=Computer+Science+Student+at+IIT+Bhilai;Backend+Developer;Full+Stack+Developer;Exploring+Generative+AI+%26+NLP" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&center=true&vCenter=true&width=700&lines=Computer+Science+Student+at+IIT+Bhilai;Backend+Developer;Full+Stack+Developer" alt="Typing Animation" />
 </p>
 
 <p align="center">
